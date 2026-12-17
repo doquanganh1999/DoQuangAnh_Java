@@ -29,9 +29,10 @@ public class Main {
         System.out.println("Nhap nha san xuat: ");
         scanner.nextLine();
         computer.setManufacturer(scanner.nextLine());
-        System.out.println("Nhap Nam san xuat may tinh: ");
+        System.out.println("Nhap nam san xuat may tinh: ");
         computer.setYear(scanner.nextInt());
         System.out.println("Nhap gia may tinh: ");
         computer.setPrice(scanner.nextDouble());
+        System.out.println("Luu y du lieu nhap sai se khong lam thay doi du lieu default!");
     }
 }

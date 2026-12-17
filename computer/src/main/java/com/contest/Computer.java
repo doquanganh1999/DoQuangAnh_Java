@@ -54,6 +54,6 @@ public class Computer {
         System.out.println("ID: "+id);
         System.out.println("Nha san xuat: "+manufacturer);
         System.out.println("Nam san xuat: "+year);
-        System.out.printf(Locale.US,"Gia: %.2f", price);
+        System.out.printf(Locale.US,"Gia: %.2f%n", price);
     }
 }
