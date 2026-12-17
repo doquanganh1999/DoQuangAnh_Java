@@ -16,11 +16,11 @@ public class Computer {
         if(id > 0) this.id = id;
         else throw IllegalArgumentException("ID phai lon hon 0");
         if(manufacturer != null || !manufacturer.isEmpty()) this.manufacturer = manufacturer;
-        else System.out.println("Nha san xuat khong duoc de trong");
+        else throw IllegalArgumentException("Nha san xuat khong duoc de trong");
         if(year > 1900) this.year = year;
-        else System.out.println("Nam san xuat phai lon hon 1900");
+        else throw IllegalArgumentException("Nam san xuat phai lon hon 1900");
         if(price > 0.0) this.price = price;
-        else System.out.println("Gia phai lon hon 0.0");
+        else throw IllegalArgumentException("Gia phai lon hon 0.0");
     }
     public int getId() {
         return id;
