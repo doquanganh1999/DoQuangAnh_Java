@@ -21,6 +21,7 @@ public class Main {
         for (Computer item : computers) {
             item.displayInfo();
         }
+        scanner.close();
     }
     private static  void input(Scanner scanner, Computer computer){
         System.out.println("Nhap ID may tinh: ");
