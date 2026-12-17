@@ -14,7 +14,7 @@ public class Computer {
     }
     public Computer(int id, String manufacturer, int year, double price) {
         if(id > 0) this.id = id;
-        else System.out.println("ID phai lon hon 0");
+        else throw IllegalArgumentException("ID phai lon hon 0");
         if(manufacturer != null || !manufacturer.isEmpty()) this.manufacturer = manufacturer;
         else System.out.println("Nha san xuat khong duoc de trong");
         if(year > 1900) this.year = year;
